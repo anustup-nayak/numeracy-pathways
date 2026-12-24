@@ -13,3 +13,9 @@ Teacher-facing explorer for the CSF numeracy Learning Outcome Framework (ages 3 
 - Each page stays one self-contained file with no build step.
 - `ns-` and `np-` localStorage keys hold a teacher's saved place. Do not rename them.
 - The repo is public. Do not add names of government officials, funders or partner staff.
+
+## Skills to load first
+If your tool has them. Skip any that are missing.
+- Any change: `code-desk`.
+- Outcomes, prerequisites or age bands: `csf-learning-outcomes`. Daily plan: `csf-early-years`.
+- Layout: `unslop`. The network view: `dataviz`.
